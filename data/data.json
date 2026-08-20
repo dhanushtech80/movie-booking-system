@@ -1,0 +1,1859 @@
+{
+    "movies": [
+        {
+            "movie_id": "M01",
+            "title": "Inception",
+            "genre": "Sci-Fi",
+            "duration_mins": 148
+        },
+        {
+            "movie_id": "M02",
+            "title": "Interstellar",
+            "genre": "Sci-Fi",
+            "duration_mins": 169
+        },
+        {
+            "movie_id": "M03",
+            "title": "The Dark Knight",
+            "genre": "Action",
+            "duration_mins": 152
+        }
+    ],
+    "shows": [
+        {
+            "show_id": "S01",
+            "movie_id": "M01",
+            "show_time": "4PM",
+            "screen_name": "Screen 1",
+            "seats": {
+                "A1": {
+                    "seat_id": "A1",
+                    "row": "A",
+                    "number": 1,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A2": {
+                    "seat_id": "A2",
+                    "row": "A",
+                    "number": 2,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A3": {
+                    "seat_id": "A3",
+                    "row": "A",
+                    "number": 3,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A4": {
+                    "seat_id": "A4",
+                    "row": "A",
+                    "number": 4,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A5": {
+                    "seat_id": "A5",
+                    "row": "A",
+                    "number": 5,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A6": {
+                    "seat_id": "A6",
+                    "row": "A",
+                    "number": 6,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A7": {
+                    "seat_id": "A7",
+                    "row": "A",
+                    "number": 7,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A8": {
+                    "seat_id": "A8",
+                    "row": "A",
+                    "number": 8,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A9": {
+                    "seat_id": "A9",
+                    "row": "A",
+                    "number": 9,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A10": {
+                    "seat_id": "A10",
+                    "row": "A",
+                    "number": 10,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B1": {
+                    "seat_id": "B1",
+                    "row": "B",
+                    "number": 1,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B2": {
+                    "seat_id": "B2",
+                    "row": "B",
+                    "number": 2,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B3": {
+                    "seat_id": "B3",
+                    "row": "B",
+                    "number": 3,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B4": {
+                    "seat_id": "B4",
+                    "row": "B",
+                    "number": 4,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B5": {
+                    "seat_id": "B5",
+                    "row": "B",
+                    "number": 5,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B6": {
+                    "seat_id": "B6",
+                    "row": "B",
+                    "number": 6,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B7": {
+                    "seat_id": "B7",
+                    "row": "B",
+                    "number": 7,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B8": {
+                    "seat_id": "B8",
+                    "row": "B",
+                    "number": 8,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B9": {
+                    "seat_id": "B9",
+                    "row": "B",
+                    "number": 9,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B10": {
+                    "seat_id": "B10",
+                    "row": "B",
+                    "number": 10,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C1": {
+                    "seat_id": "C1",
+                    "row": "C",
+                    "number": 1,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C2": {
+                    "seat_id": "C2",
+                    "row": "C",
+                    "number": 2,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C3": {
+                    "seat_id": "C3",
+                    "row": "C",
+                    "number": 3,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C4": {
+                    "seat_id": "C4",
+                    "row": "C",
+                    "number": 4,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C5": {
+                    "seat_id": "C5",
+                    "row": "C",
+                    "number": 5,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C6": {
+                    "seat_id": "C6",
+                    "row": "C",
+                    "number": 6,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C7": {
+                    "seat_id": "C7",
+                    "row": "C",
+                    "number": 7,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C8": {
+                    "seat_id": "C8",
+                    "row": "C",
+                    "number": 8,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C9": {
+                    "seat_id": "C9",
+                    "row": "C",
+                    "number": 9,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C10": {
+                    "seat_id": "C10",
+                    "row": "C",
+                    "number": 10,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D1": {
+                    "seat_id": "D1",
+                    "row": "D",
+                    "number": 1,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D2": {
+                    "seat_id": "D2",
+                    "row": "D",
+                    "number": 2,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D3": {
+                    "seat_id": "D3",
+                    "row": "D",
+                    "number": 3,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D4": {
+                    "seat_id": "D4",
+                    "row": "D",
+                    "number": 4,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D5": {
+                    "seat_id": "D5",
+                    "row": "D",
+                    "number": 5,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D6": {
+                    "seat_id": "D6",
+                    "row": "D",
+                    "number": 6,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D7": {
+                    "seat_id": "D7",
+                    "row": "D",
+                    "number": 7,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D8": {
+                    "seat_id": "D8",
+                    "row": "D",
+                    "number": 8,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D9": {
+                    "seat_id": "D9",
+                    "row": "D",
+                    "number": 9,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D10": {
+                    "seat_id": "D10",
+                    "row": "D",
+                    "number": 10,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E1": {
+                    "seat_id": "E1",
+                    "row": "E",
+                    "number": 1,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E2": {
+                    "seat_id": "E2",
+                    "row": "E",
+                    "number": 2,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E3": {
+                    "seat_id": "E3",
+                    "row": "E",
+                    "number": 3,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E4": {
+                    "seat_id": "E4",
+                    "row": "E",
+                    "number": 4,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E5": {
+                    "seat_id": "E5",
+                    "row": "E",
+                    "number": 5,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E6": {
+                    "seat_id": "E6",
+                    "row": "E",
+                    "number": 6,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E7": {
+                    "seat_id": "E7",
+                    "row": "E",
+                    "number": 7,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E8": {
+                    "seat_id": "E8",
+                    "row": "E",
+                    "number": 8,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E9": {
+                    "seat_id": "E9",
+                    "row": "E",
+                    "number": 9,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E10": {
+                    "seat_id": "E10",
+                    "row": "E",
+                    "number": 10,
+                    "is_booked": false,
+                    "customer_id": null
+                }
+            }
+        },
+        {
+            "show_id": "S02",
+            "movie_id": "M01",
+            "show_time": "7PM",
+            "screen_name": "Screen 1",
+            "seats": {
+                "A1": {
+                    "seat_id": "A1",
+                    "row": "A",
+                    "number": 1,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A2": {
+                    "seat_id": "A2",
+                    "row": "A",
+                    "number": 2,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A3": {
+                    "seat_id": "A3",
+                    "row": "A",
+                    "number": 3,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A4": {
+                    "seat_id": "A4",
+                    "row": "A",
+                    "number": 4,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A5": {
+                    "seat_id": "A5",
+                    "row": "A",
+                    "number": 5,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A6": {
+                    "seat_id": "A6",
+                    "row": "A",
+                    "number": 6,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A7": {
+                    "seat_id": "A7",
+                    "row": "A",
+                    "number": 7,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A8": {
+                    "seat_id": "A8",
+                    "row": "A",
+                    "number": 8,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A9": {
+                    "seat_id": "A9",
+                    "row": "A",
+                    "number": 9,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A10": {
+                    "seat_id": "A10",
+                    "row": "A",
+                    "number": 10,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B1": {
+                    "seat_id": "B1",
+                    "row": "B",
+                    "number": 1,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B2": {
+                    "seat_id": "B2",
+                    "row": "B",
+                    "number": 2,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B3": {
+                    "seat_id": "B3",
+                    "row": "B",
+                    "number": 3,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B4": {
+                    "seat_id": "B4",
+                    "row": "B",
+                    "number": 4,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B5": {
+                    "seat_id": "B5",
+                    "row": "B",
+                    "number": 5,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B6": {
+                    "seat_id": "B6",
+                    "row": "B",
+                    "number": 6,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B7": {
+                    "seat_id": "B7",
+                    "row": "B",
+                    "number": 7,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B8": {
+                    "seat_id": "B8",
+                    "row": "B",
+                    "number": 8,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B9": {
+                    "seat_id": "B9",
+                    "row": "B",
+                    "number": 9,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B10": {
+                    "seat_id": "B10",
+                    "row": "B",
+                    "number": 10,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C1": {
+                    "seat_id": "C1",
+                    "row": "C",
+                    "number": 1,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C2": {
+                    "seat_id": "C2",
+                    "row": "C",
+                    "number": 2,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C3": {
+                    "seat_id": "C3",
+                    "row": "C",
+                    "number": 3,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C4": {
+                    "seat_id": "C4",
+                    "row": "C",
+                    "number": 4,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C5": {
+                    "seat_id": "C5",
+                    "row": "C",
+                    "number": 5,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C6": {
+                    "seat_id": "C6",
+                    "row": "C",
+                    "number": 6,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C7": {
+                    "seat_id": "C7",
+                    "row": "C",
+                    "number": 7,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C8": {
+                    "seat_id": "C8",
+                    "row": "C",
+                    "number": 8,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C9": {
+                    "seat_id": "C9",
+                    "row": "C",
+                    "number": 9,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C10": {
+                    "seat_id": "C10",
+                    "row": "C",
+                    "number": 10,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D1": {
+                    "seat_id": "D1",
+                    "row": "D",
+                    "number": 1,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D2": {
+                    "seat_id": "D2",
+                    "row": "D",
+                    "number": 2,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D3": {
+                    "seat_id": "D3",
+                    "row": "D",
+                    "number": 3,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D4": {
+                    "seat_id": "D4",
+                    "row": "D",
+                    "number": 4,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D5": {
+                    "seat_id": "D5",
+                    "row": "D",
+                    "number": 5,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D6": {
+                    "seat_id": "D6",
+                    "row": "D",
+                    "number": 6,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D7": {
+                    "seat_id": "D7",
+                    "row": "D",
+                    "number": 7,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D8": {
+                    "seat_id": "D8",
+                    "row": "D",
+                    "number": 8,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D9": {
+                    "seat_id": "D9",
+                    "row": "D",
+                    "number": 9,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D10": {
+                    "seat_id": "D10",
+                    "row": "D",
+                    "number": 10,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E1": {
+                    "seat_id": "E1",
+                    "row": "E",
+                    "number": 1,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E2": {
+                    "seat_id": "E2",
+                    "row": "E",
+                    "number": 2,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E3": {
+                    "seat_id": "E3",
+                    "row": "E",
+                    "number": 3,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E4": {
+                    "seat_id": "E4",
+                    "row": "E",
+                    "number": 4,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E5": {
+                    "seat_id": "E5",
+                    "row": "E",
+                    "number": 5,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E6": {
+                    "seat_id": "E6",
+                    "row": "E",
+                    "number": 6,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E7": {
+                    "seat_id": "E7",
+                    "row": "E",
+                    "number": 7,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E8": {
+                    "seat_id": "E8",
+                    "row": "E",
+                    "number": 8,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E9": {
+                    "seat_id": "E9",
+                    "row": "E",
+                    "number": 9,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E10": {
+                    "seat_id": "E10",
+                    "row": "E",
+                    "number": 10,
+                    "is_booked": false,
+                    "customer_id": null
+                }
+            }
+        },
+        {
+            "show_id": "S03",
+            "movie_id": "M02",
+            "show_time": "7PM",
+            "screen_name": "Screen 2",
+            "seats": {
+                "A1": {
+                    "seat_id": "A1",
+                    "row": "A",
+                    "number": 1,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A2": {
+                    "seat_id": "A2",
+                    "row": "A",
+                    "number": 2,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A3": {
+                    "seat_id": "A3",
+                    "row": "A",
+                    "number": 3,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A4": {
+                    "seat_id": "A4",
+                    "row": "A",
+                    "number": 4,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A5": {
+                    "seat_id": "A5",
+                    "row": "A",
+                    "number": 5,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A6": {
+                    "seat_id": "A6",
+                    "row": "A",
+                    "number": 6,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A7": {
+                    "seat_id": "A7",
+                    "row": "A",
+                    "number": 7,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A8": {
+                    "seat_id": "A8",
+                    "row": "A",
+                    "number": 8,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A9": {
+                    "seat_id": "A9",
+                    "row": "A",
+                    "number": 9,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A10": {
+                    "seat_id": "A10",
+                    "row": "A",
+                    "number": 10,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B1": {
+                    "seat_id": "B1",
+                    "row": "B",
+                    "number": 1,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B2": {
+                    "seat_id": "B2",
+                    "row": "B",
+                    "number": 2,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B3": {
+                    "seat_id": "B3",
+                    "row": "B",
+                    "number": 3,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B4": {
+                    "seat_id": "B4",
+                    "row": "B",
+                    "number": 4,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B5": {
+                    "seat_id": "B5",
+                    "row": "B",
+                    "number": 5,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B6": {
+                    "seat_id": "B6",
+                    "row": "B",
+                    "number": 6,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B7": {
+                    "seat_id": "B7",
+                    "row": "B",
+                    "number": 7,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B8": {
+                    "seat_id": "B8",
+                    "row": "B",
+                    "number": 8,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B9": {
+                    "seat_id": "B9",
+                    "row": "B",
+                    "number": 9,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B10": {
+                    "seat_id": "B10",
+                    "row": "B",
+                    "number": 10,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C1": {
+                    "seat_id": "C1",
+                    "row": "C",
+                    "number": 1,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C2": {
+                    "seat_id": "C2",
+                    "row": "C",
+                    "number": 2,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C3": {
+                    "seat_id": "C3",
+                    "row": "C",
+                    "number": 3,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C4": {
+                    "seat_id": "C4",
+                    "row": "C",
+                    "number": 4,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C5": {
+                    "seat_id": "C5",
+                    "row": "C",
+                    "number": 5,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C6": {
+                    "seat_id": "C6",
+                    "row": "C",
+                    "number": 6,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C7": {
+                    "seat_id": "C7",
+                    "row": "C",
+                    "number": 7,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C8": {
+                    "seat_id": "C8",
+                    "row": "C",
+                    "number": 8,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C9": {
+                    "seat_id": "C9",
+                    "row": "C",
+                    "number": 9,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C10": {
+                    "seat_id": "C10",
+                    "row": "C",
+                    "number": 10,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D1": {
+                    "seat_id": "D1",
+                    "row": "D",
+                    "number": 1,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D2": {
+                    "seat_id": "D2",
+                    "row": "D",
+                    "number": 2,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D3": {
+                    "seat_id": "D3",
+                    "row": "D",
+                    "number": 3,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D4": {
+                    "seat_id": "D4",
+                    "row": "D",
+                    "number": 4,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D5": {
+                    "seat_id": "D5",
+                    "row": "D",
+                    "number": 5,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D6": {
+                    "seat_id": "D6",
+                    "row": "D",
+                    "number": 6,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D7": {
+                    "seat_id": "D7",
+                    "row": "D",
+                    "number": 7,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D8": {
+                    "seat_id": "D8",
+                    "row": "D",
+                    "number": 8,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D9": {
+                    "seat_id": "D9",
+                    "row": "D",
+                    "number": 9,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D10": {
+                    "seat_id": "D10",
+                    "row": "D",
+                    "number": 10,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E1": {
+                    "seat_id": "E1",
+                    "row": "E",
+                    "number": 1,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E2": {
+                    "seat_id": "E2",
+                    "row": "E",
+                    "number": 2,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E3": {
+                    "seat_id": "E3",
+                    "row": "E",
+                    "number": 3,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E4": {
+                    "seat_id": "E4",
+                    "row": "E",
+                    "number": 4,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E5": {
+                    "seat_id": "E5",
+                    "row": "E",
+                    "number": 5,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E6": {
+                    "seat_id": "E6",
+                    "row": "E",
+                    "number": 6,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E7": {
+                    "seat_id": "E7",
+                    "row": "E",
+                    "number": 7,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E8": {
+                    "seat_id": "E8",
+                    "row": "E",
+                    "number": 8,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E9": {
+                    "seat_id": "E9",
+                    "row": "E",
+                    "number": 9,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E10": {
+                    "seat_id": "E10",
+                    "row": "E",
+                    "number": 10,
+                    "is_booked": false,
+                    "customer_id": null
+                }
+            }
+        },
+        {
+            "show_id": "S04",
+            "movie_id": "M02",
+            "show_time": "9PM",
+            "screen_name": "Screen 2",
+            "seats": {
+                "A1": {
+                    "seat_id": "A1",
+                    "row": "A",
+                    "number": 1,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A2": {
+                    "seat_id": "A2",
+                    "row": "A",
+                    "number": 2,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A3": {
+                    "seat_id": "A3",
+                    "row": "A",
+                    "number": 3,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A4": {
+                    "seat_id": "A4",
+                    "row": "A",
+                    "number": 4,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A5": {
+                    "seat_id": "A5",
+                    "row": "A",
+                    "number": 5,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A6": {
+                    "seat_id": "A6",
+                    "row": "A",
+                    "number": 6,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A7": {
+                    "seat_id": "A7",
+                    "row": "A",
+                    "number": 7,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A8": {
+                    "seat_id": "A8",
+                    "row": "A",
+                    "number": 8,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A9": {
+                    "seat_id": "A9",
+                    "row": "A",
+                    "number": 9,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A10": {
+                    "seat_id": "A10",
+                    "row": "A",
+                    "number": 10,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B1": {
+                    "seat_id": "B1",
+                    "row": "B",
+                    "number": 1,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B2": {
+                    "seat_id": "B2",
+                    "row": "B",
+                    "number": 2,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B3": {
+                    "seat_id": "B3",
+                    "row": "B",
+                    "number": 3,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B4": {
+                    "seat_id": "B4",
+                    "row": "B",
+                    "number": 4,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B5": {
+                    "seat_id": "B5",
+                    "row": "B",
+                    "number": 5,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B6": {
+                    "seat_id": "B6",
+                    "row": "B",
+                    "number": 6,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B7": {
+                    "seat_id": "B7",
+                    "row": "B",
+                    "number": 7,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B8": {
+                    "seat_id": "B8",
+                    "row": "B",
+                    "number": 8,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B9": {
+                    "seat_id": "B9",
+                    "row": "B",
+                    "number": 9,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B10": {
+                    "seat_id": "B10",
+                    "row": "B",
+                    "number": 10,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C1": {
+                    "seat_id": "C1",
+                    "row": "C",
+                    "number": 1,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C2": {
+                    "seat_id": "C2",
+                    "row": "C",
+                    "number": 2,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C3": {
+                    "seat_id": "C3",
+                    "row": "C",
+                    "number": 3,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C4": {
+                    "seat_id": "C4",
+                    "row": "C",
+                    "number": 4,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C5": {
+                    "seat_id": "C5",
+                    "row": "C",
+                    "number": 5,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C6": {
+                    "seat_id": "C6",
+                    "row": "C",
+                    "number": 6,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C7": {
+                    "seat_id": "C7",
+                    "row": "C",
+                    "number": 7,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C8": {
+                    "seat_id": "C8",
+                    "row": "C",
+                    "number": 8,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C9": {
+                    "seat_id": "C9",
+                    "row": "C",
+                    "number": 9,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C10": {
+                    "seat_id": "C10",
+                    "row": "C",
+                    "number": 10,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D1": {
+                    "seat_id": "D1",
+                    "row": "D",
+                    "number": 1,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D2": {
+                    "seat_id": "D2",
+                    "row": "D",
+                    "number": 2,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D3": {
+                    "seat_id": "D3",
+                    "row": "D",
+                    "number": 3,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D4": {
+                    "seat_id": "D4",
+                    "row": "D",
+                    "number": 4,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D5": {
+                    "seat_id": "D5",
+                    "row": "D",
+                    "number": 5,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D6": {
+                    "seat_id": "D6",
+                    "row": "D",
+                    "number": 6,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D7": {
+                    "seat_id": "D7",
+                    "row": "D",
+                    "number": 7,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D8": {
+                    "seat_id": "D8",
+                    "row": "D",
+                    "number": 8,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D9": {
+                    "seat_id": "D9",
+                    "row": "D",
+                    "number": 9,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D10": {
+                    "seat_id": "D10",
+                    "row": "D",
+                    "number": 10,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E1": {
+                    "seat_id": "E1",
+                    "row": "E",
+                    "number": 1,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E2": {
+                    "seat_id": "E2",
+                    "row": "E",
+                    "number": 2,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E3": {
+                    "seat_id": "E3",
+                    "row": "E",
+                    "number": 3,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E4": {
+                    "seat_id": "E4",
+                    "row": "E",
+                    "number": 4,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E5": {
+                    "seat_id": "E5",
+                    "row": "E",
+                    "number": 5,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E6": {
+                    "seat_id": "E6",
+                    "row": "E",
+                    "number": 6,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E7": {
+                    "seat_id": "E7",
+                    "row": "E",
+                    "number": 7,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E8": {
+                    "seat_id": "E8",
+                    "row": "E",
+                    "number": 8,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E9": {
+                    "seat_id": "E9",
+                    "row": "E",
+                    "number": 9,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E10": {
+                    "seat_id": "E10",
+                    "row": "E",
+                    "number": 10,
+                    "is_booked": false,
+                    "customer_id": null
+                }
+            }
+        },
+        {
+            "show_id": "S05",
+            "movie_id": "M03",
+            "show_time": "8PM",
+            "screen_name": "Screen 3",
+            "seats": {
+                "A1": {
+                    "seat_id": "A1",
+                    "row": "A",
+                    "number": 1,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A2": {
+                    "seat_id": "A2",
+                    "row": "A",
+                    "number": 2,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A3": {
+                    "seat_id": "A3",
+                    "row": "A",
+                    "number": 3,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A4": {
+                    "seat_id": "A4",
+                    "row": "A",
+                    "number": 4,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A5": {
+                    "seat_id": "A5",
+                    "row": "A",
+                    "number": 5,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A6": {
+                    "seat_id": "A6",
+                    "row": "A",
+                    "number": 6,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A7": {
+                    "seat_id": "A7",
+                    "row": "A",
+                    "number": 7,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A8": {
+                    "seat_id": "A8",
+                    "row": "A",
+                    "number": 8,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A9": {
+                    "seat_id": "A9",
+                    "row": "A",
+                    "number": 9,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "A10": {
+                    "seat_id": "A10",
+                    "row": "A",
+                    "number": 10,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B1": {
+                    "seat_id": "B1",
+                    "row": "B",
+                    "number": 1,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B2": {
+                    "seat_id": "B2",
+                    "row": "B",
+                    "number": 2,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B3": {
+                    "seat_id": "B3",
+                    "row": "B",
+                    "number": 3,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B4": {
+                    "seat_id": "B4",
+                    "row": "B",
+                    "number": 4,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B5": {
+                    "seat_id": "B5",
+                    "row": "B",
+                    "number": 5,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B6": {
+                    "seat_id": "B6",
+                    "row": "B",
+                    "number": 6,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B7": {
+                    "seat_id": "B7",
+                    "row": "B",
+                    "number": 7,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B8": {
+                    "seat_id": "B8",
+                    "row": "B",
+                    "number": 8,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B9": {
+                    "seat_id": "B9",
+                    "row": "B",
+                    "number": 9,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "B10": {
+                    "seat_id": "B10",
+                    "row": "B",
+                    "number": 10,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C1": {
+                    "seat_id": "C1",
+                    "row": "C",
+                    "number": 1,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C2": {
+                    "seat_id": "C2",
+                    "row": "C",
+                    "number": 2,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C3": {
+                    "seat_id": "C3",
+                    "row": "C",
+                    "number": 3,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C4": {
+                    "seat_id": "C4",
+                    "row": "C",
+                    "number": 4,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C5": {
+                    "seat_id": "C5",
+                    "row": "C",
+                    "number": 5,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C6": {
+                    "seat_id": "C6",
+                    "row": "C",
+                    "number": 6,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C7": {
+                    "seat_id": "C7",
+                    "row": "C",
+                    "number": 7,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C8": {
+                    "seat_id": "C8",
+                    "row": "C",
+                    "number": 8,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C9": {
+                    "seat_id": "C9",
+                    "row": "C",
+                    "number": 9,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "C10": {
+                    "seat_id": "C10",
+                    "row": "C",
+                    "number": 10,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D1": {
+                    "seat_id": "D1",
+                    "row": "D",
+                    "number": 1,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D2": {
+                    "seat_id": "D2",
+                    "row": "D",
+                    "number": 2,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D3": {
+                    "seat_id": "D3",
+                    "row": "D",
+                    "number": 3,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D4": {
+                    "seat_id": "D4",
+                    "row": "D",
+                    "number": 4,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D5": {
+                    "seat_id": "D5",
+                    "row": "D",
+                    "number": 5,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D6": {
+                    "seat_id": "D6",
+                    "row": "D",
+                    "number": 6,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D7": {
+                    "seat_id": "D7",
+                    "row": "D",
+                    "number": 7,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D8": {
+                    "seat_id": "D8",
+                    "row": "D",
+                    "number": 8,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D9": {
+                    "seat_id": "D9",
+                    "row": "D",
+                    "number": 9,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "D10": {
+                    "seat_id": "D10",
+                    "row": "D",
+                    "number": 10,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E1": {
+                    "seat_id": "E1",
+                    "row": "E",
+                    "number": 1,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E2": {
+                    "seat_id": "E2",
+                    "row": "E",
+                    "number": 2,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E3": {
+                    "seat_id": "E3",
+                    "row": "E",
+                    "number": 3,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E4": {
+                    "seat_id": "E4",
+                    "row": "E",
+                    "number": 4,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E5": {
+                    "seat_id": "E5",
+                    "row": "E",
+                    "number": 5,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E6": {
+                    "seat_id": "E6",
+                    "row": "E",
+                    "number": 6,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E7": {
+                    "seat_id": "E7",
+                    "row": "E",
+                    "number": 7,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E8": {
+                    "seat_id": "E8",
+                    "row": "E",
+                    "number": 8,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E9": {
+                    "seat_id": "E9",
+                    "row": "E",
+                    "number": 9,
+                    "is_booked": false,
+                    "customer_id": null
+                },
+                "E10": {
+                    "seat_id": "E10",
+                    "row": "E",
+                    "number": 10,
+                    "is_booked": false,
+                    "customer_id": null
+                }
+            }
+        }
+    ],
+    "customers": [
+        {
+            "customer_id": "C01",
+            "name": "John Doe",
+            "email": "john@example.com"
+        }
+    ],
+    "bookings": [
+        {
+            "booking_id": "BK-4633BC",
+            "customer_id": "C01",
+            "movie_id": "M01",
+            "show_time": "7PM",
+            "seat_id": "A10",
+            "status": "CANCELLED",
+            "timestamp": "2026-08-19 21:14:54"
+        },
+        {
+            "booking_id": "BK-DD2356",
+            "customer_id": "C01",
+            "movie_id": "M01",
+            "show_time": "7PM",
+            "seat_id": "A10",
+            "status": "CANCELLED",
+            "timestamp": "2026-08-19 21:32:45"
+        },
+        {
+            "booking_id": "BK-F0B850",
+            "customer_id": "C01",
+            "movie_id": "M01",
+            "show_time": "7PM",
+            "seat_id": "A10",
+            "status": "CANCELLED",
+            "timestamp": "2026-08-19 21:32:53"
+        },
+        {
+            "booking_id": "BK-6CABE8",
+            "customer_id": "C01",
+            "movie_id": "M01",
+            "show_time": "7PM",
+            "seat_id": "A10",
+            "status": "CANCELLED",
+            "timestamp": "2026-08-19 21:33:08"
+        }
+    ]
+}
